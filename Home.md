@@ -1,9 +1,9 @@
 # Introduction
-This extension adds support, especially end to end transaction identification, for **Apache Wicket** framework. 
+This extension adds support, especially quality checks, for **JD Edwards Enterprise One**. 
 
 # In what situation should you install this extension?
 When your application is built on top of JD Edwards Enterprise One.
-This extension will analyze custom Reports and custom Forms. (TBC)
+This extension will analyze custom Reports and custom Forms.
 
 # JD Edwards Enterprise One versions compatibility
 
